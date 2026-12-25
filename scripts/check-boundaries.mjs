@@ -1,5 +1,5 @@
 import { readdir, readFile, access } from 'node:fs/promises';
-import { resolve, relative, dirname, extname, posix } from 'node:path';
+import { resolve, relative, dirname, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'acorn';
 
